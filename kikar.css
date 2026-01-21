@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.title {
+    background-color: black;
+    width: 100%;
+    height: 100px;
+    
+}
+#logo {
+    width: 95px;
+    display: inline-block;
+    text-align: center;
+    position: absolute;
+    margin: 0px 45%;
+}
